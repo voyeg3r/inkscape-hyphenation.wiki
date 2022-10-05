@@ -14,6 +14,12 @@ Estou propenso a usar a biblioteca langdetect do python e adiconar a mesma como 
 
 O arquivo que faz a detecção da linguagem é **langdetect.py**
 
+Para instalar a referida biblioteca basta fazer:
+
+```sh
+pip install --user langdetect
+```
+
 
 
 
