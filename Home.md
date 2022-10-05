@@ -20,6 +20,9 @@ Para instalar a referida biblioteca basta fazer:
 pip install --user langdetect
 ```
 
+Dentro do diretório hyphenetor/rules vou adiconar o dicionário pt_BR de hifenização:
+
+https://github.com/LibreOffice/dictionaries/blob/master/pt_BR/hyph_pt_BR.dic
 
 
 
