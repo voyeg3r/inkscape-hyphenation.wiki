@@ -16,7 +16,7 @@ O arquivo que faz a detecção da linguagem é **langdetect.py**
 
 Para instalar a referida biblioteca basta fazer:
 
-```sh
+```bash
 pip install --user langdetect
 ```
 
